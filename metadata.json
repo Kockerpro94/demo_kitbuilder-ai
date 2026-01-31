@@ -1,0 +1,8 @@
+{
+  "name": "Kitbuilder AI",
+  "description": "An advanced AI-powered design orchestration platform for building, comparing, and deploying high-fidelity kits with real-time system monitoring and model routing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
