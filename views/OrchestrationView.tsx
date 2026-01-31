@@ -157,7 +157,7 @@ const OrchestrationView: React.FC = () => {
             ) : (
                routingLog.map((log, i) => (
                   <div key={i} className="flex gap-2">
-                    <span className="text-primary">></span>
+                    <span className="text-primary">&gt;</span>
                     <span className="text-slate-300">{log}</span>
                   </div>
                ))
